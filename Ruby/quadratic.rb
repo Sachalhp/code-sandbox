@@ -3,6 +3,7 @@ def quadratic(a, b, c)
 
   delta = b**2 - 4*a*c
   raise ArgumentError, "imaginary solutions aren't implemented yet" if delta < 0
+
   if delta.zero?
     x = -b / (2.0*a)
     [x]
