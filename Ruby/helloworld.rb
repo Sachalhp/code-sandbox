@@ -1,3 +1,3 @@
 def printhw
-  puts "Hello World!"
+  puts 'Hello World!'
 end

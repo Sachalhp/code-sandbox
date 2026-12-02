@@ -4,6 +4,7 @@ quadratic equation solver
 
 from math import sqrt
 
+
 def quadratic(a, b, c):
     if a == 0:
         raise ValueError("a cannot be equal to 0")
