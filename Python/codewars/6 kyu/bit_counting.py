@@ -1,3 +1,8 @@
+'''
+This code is meant for CODE WARS.
+It may not work.
+'''
+
 def count_bits(n):
     r = 0
     while n != 0:

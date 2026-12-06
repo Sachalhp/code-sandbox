@@ -1,3 +1,8 @@
+'''
+This code is meant for CODE WARS.
+It may not work.
+'''
+
 def disemvowel(t):
     unauth = list('aeuioAEUIO')
     autht = ''

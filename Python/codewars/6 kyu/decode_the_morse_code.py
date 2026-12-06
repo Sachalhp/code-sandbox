@@ -1,6 +1,6 @@
 '''
-THIS CODE IS MEANT TO BE USED IN CODE WARS.
-TO USE IT ANYWAYS, PLEASE USE MY MORSE CODE TRANSLATER (not created yet)
+This code is meant for CODE WARS.
+It may not work.
 '''
 
 from preloaded import MORSE_CODE

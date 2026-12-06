@@ -1,3 +1,8 @@
+'''
+This code is meant for CODE WARS.
+It may not work.
+'''
+
 def is_pangram(st):
     l = list('abcdefghijklmnopqrstuvwxyz')
     majl = list('ABCDEFGHIJKLMNOPQRSTUVWXYZ')
